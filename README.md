@@ -26,4 +26,4 @@ Indie game developer focused on **low-poly 3D worlds**, **tactical combat mechan
 ### Connect & Follow
 * **itch.io:** [yussifii.itch.io](https://yussifii.itch.io)
 * **YouTube Devlogs:** [@yussifiigames](https://www.youtube.com/@yussifiigames)
-* **Portfolio:** https://yussifii.github.io/
+* **Portfolio:** https://yussifii.github.io
