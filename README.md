@@ -11,9 +11,6 @@ Indie game developer focused on **low-poly 3D worlds**, **tactical combat mechan
 
 * **[The Dying Dawn](https://github.com/yussifii/the-dying-dawn-updates)** *(In Development)*  
   A low-poly 3D Co-op Action RPG built in **Godot Engine** with **Epic Online Services (EOS)** multiplayer. Features timing-based melee combat (parries, blocks, armor breaks), a 15+ skill Archer class, village crafting, and boss encounters.
-* **[Can You Lie](https://yussifii.itch.io)**  
-  A multiplayer bluffing and card game powered by Epic Online Services for Windows.
-
 ---
 
 ### Tools & Tech Stack
